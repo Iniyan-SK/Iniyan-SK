@@ -17,7 +17,7 @@ I’m a MERN Stack Web Developer, React Native Mobile App Developer, and PHP Dev
 
 ### ✍️ Random Dev Quote
 
-<h1>"EAT | CODE | SLEEP | REPEAT"</h1>
+<p>"EAT | CODE | SLEEP | REPEAT"</p>
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Iniyan-SK&limit=5&theme=dark&combine_all_yearly_contributions=true)
